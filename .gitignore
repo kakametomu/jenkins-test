@@ -1,0 +1,26 @@
+# Jenkins local data
+jenkins_home/
+*.jpi
+*.hpi
+
+# Docker Compose local overrides
+compose.override.yaml
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
